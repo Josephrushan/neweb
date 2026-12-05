@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" rx="18" fill="#0F172A"/>
+  <rect x="44" y="44" width="632" height="452" rx="20" fill="#FFFFFF"/>
+  <rect x="44" y="44" width="184" height="452" rx="20" fill="#072432"/>
+  <rect x="198" y="44" width="30" height="452" fill="#072432"/>
+  <text x="68" y="90" fill="#00FF8E" font-family="Arial, sans-serif" font-size="18" font-weight="800">educater.</text>
+  <rect x="64" y="124" width="144" height="36" rx="10" fill="rgba(0,255,142,0.18)"/>
+  <text x="80" y="147" fill="#00FF8E" font-family="Arial, sans-serif" font-size="13" font-weight="700">Tutoring Hub</text>
+  <text x="80" y="190" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="13">Grade Chats</text>
+  <text x="80" y="226" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="13">Homework</text>
+  <text x="80" y="262" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="13">Yearbook</text>
+  <text x="80" y="298" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="13">Direct Inbox</text>
+
+  <text x="258" y="92" fill="#072432" font-family="Arial, sans-serif" font-size="22" font-weight="800">Grade 10 · Tutoring Hub</text>
+  <rect x="258" y="120" width="386" height="148" rx="14" fill="#072432"/>
+  <circle cx="451" cy="184" r="28" fill="#00FF8E"/>
+  <path d="M444 172l20 12-20 12v-24z" fill="#072432"/>
+  <text x="280" y="246" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">Video Guide: Quadratic Equations Step-by-Step</text>
+
+  <rect x="258" y="288" width="184" height="176" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="278" y="328" fill="#072432" font-family="Arial, sans-serif" font-size="16" font-weight="700">Study Notes</text>
+  <text x="278" y="356" fill="#64748B" font-family="Arial, sans-serif" font-size="13">Downloadable PDF</text>
+  <text x="278" y="376" fill="#64748B" font-family="Arial, sans-serif" font-size="13">past paper packs</text>
+  <rect x="278" y="408" width="110" height="28" rx="14" fill="#00FF8E"/>
+  <text x="296" y="427" fill="#072432" font-family="Arial, sans-serif" font-size="12" font-weight="800">OPEN GUIDE</text>
+
+  <rect x="460" y="288" width="184" height="176" rx="14" fill="#E6FFF3" stroke="#00FF8E"/>
+  <text x="480" y="328" fill="#072432" font-family="Arial, sans-serif" font-size="16" font-weight="700">Homework</text>
+  <text x="480" y="356" fill="#334155" font-family="Arial, sans-serif" font-size="13">Digital submissions</text>
+  <text x="480" y="376" fill="#334155" font-family="Arial, sans-serif" font-size="13">&amp; parent signatures</text>
+  <rect x="480" y="408" width="110" height="28" rx="14" fill="#072432"/>
+  <text x="498" y="427" fill="#00FF8E" font-family="Arial, sans-serif" font-size="12" font-weight="800">SIGNED ✓</text>
+</svg>

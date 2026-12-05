@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="100" viewBox="0 0 312 100" fill="none">
+  <rect x="2" y="2" width="308" height="96" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="20" y="24" width="52" height="52" rx="12" fill="#072432" stroke="rgba(0,255,142,0.4)" stroke-width="1.5"/>
+  <g transform="translate(34,38)"><rect x="3" y="11" width="18" height="11" rx="2" stroke="#00ff8e" stroke-width="2" fill="none"/><path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="#00ff8e" stroke-width="2"/></g>
+  <text x="88" y="45" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">Zero Data Selling</text>
+  <text x="88" y="69" fill="#00FF8E" font-family="Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.8">CHILD PRIVACY FIRST</text>
+</svg>

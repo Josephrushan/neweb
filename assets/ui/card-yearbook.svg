@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="600" viewBox="0 0 700 600" fill="none">
+  <rect width="700" height="600" rx="20" fill="#EEF2F5"/>
+  <rect x="40" y="36" width="620" height="528" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="40" y="36" width="620" height="68" rx="22" fill="#072432"/>
+  <rect x="40" y="82" width="620" height="22" fill="#072432"/>
+  <circle cx="80" cy="70" r="14" fill="#00FF8E"/>
+  <text x="108" y="76" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">Auto Yearbook · 2026 Archive</text>
+  <rect x="520" y="54" width="116" height="32" rx="16" fill="rgba(0,255,142,0.18)"/>
+  <text x="542" y="75" fill="#00FF8E" font-family="Arial, sans-serif" font-size="13" font-weight="700">GRADE 10</text>
+  <!-- Photo grid -->
+  <rect x="68" y="128" width="176" height="170" rx="14" fill="#072432"/>
+  <circle cx="116" cy="184" r="24" fill="#00FF8E" opacity="0.85"/>
+  <path d="M68 258 L130 205 L182 246 L216 218 L244 258 V284 Q244 298 230 298 H82 Q68 298 68 284 Z" fill="#0D4158"/>
+  <text x="82" y="284" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="700">Athletics Day</text>
+
+  <rect x="262" y="128" width="176" height="170" rx="14" fill="#E6FFF3"/>
+  <rect x="284" y="152" width="132" height="80" rx="10" fill="#072432"/>
+  <text x="304" y="198" fill="#00FF8E" font-family="Arial, sans-serif" font-size="24" font-weight="800">365</text>
+  <text x="284" y="258" fill="#072432" font-family="Arial, sans-serif" font-size="14" font-weight="700">Science Expo</text>
+  <text x="284" y="278" fill="#64748B" font-family="Arial, sans-serif" font-size="12">48 photos harvested</text>
+
+  <rect x="456" y="128" width="176" height="170" rx="14" fill="#F1F5F9"/>
+  <circle cx="544" cy="192" r="34" fill="#072432"/>
+  <path d="M530 192l10 10 18-18" stroke="#00FF8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="488" y="258" fill="#072432" font-family="Arial, sans-serif" font-size="14" font-weight="700">Auto-Compiled</text>
+  <text x="492" y="278" fill="#64748B" font-family="Arial, sans-serif" font-size="12">Grade-locked view</text>
+
+  <!-- Bottom highlight bar -->
+  <rect x="68" y="322" width="564" height="106" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="92" y="360" fill="#072432" font-family="Arial, sans-serif" font-size="18" font-weight="700">Daily Campus Moments, Preserved Automatically</text>
+  <text x="92" y="388" fill="#64748B" font-family="Arial, sans-serif" font-size="14">Teachers post class photos once; Educater builds your annual archive.</text>
+  <rect x="92" y="402" width="180" height="8" rx="4" fill="#00FF8E"/>
+
+  <rect x="68" y="448" width="272" height="86" rx="14" fill="#072432"/>
+  <text x="90" y="485" fill="#00FF8E" font-family="Arial, sans-serif" font-size="13" font-weight="700">VERIFIED ACCESS</text>
+  <text x="90" y="512" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="16" font-weight="600">Parents &amp; Students Only</text>
+
+  <rect x="360" y="448" width="272" height="86" rx="14" fill="#E6FFF3" stroke="#00FF8E"/>
+  <text x="382" y="485" fill="#072432" font-family="Arial, sans-serif" font-size="13" font-weight="700">ZERO EXTRA COST</text>
+  <text x="382" y="512" fill="#072432" font-family="Arial, sans-serif" font-size="16" font-weight="700">Included in R50 / Month</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="600" viewBox="0 0 700 600" fill="none">
+  <rect width="700" height="600" rx="20" fill="#EEF2F5"/>
+  <rect x="40" y="36" width="620" height="528" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="40" y="36" width="620" height="68" rx="22" fill="#072432"/>
+  <rect x="40" y="82" width="620" height="22" fill="#072432"/>
+  <text x="72" y="76" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">Tutoring Hub · Grade 1–12 Guides</text>
+  <rect x="506" y="54" width="130" height="32" rx="16" fill="#00FF8E"/>
+  <text x="526" y="75" fill="#072432" font-family="Arial, sans-serif" font-size="13" font-weight="800">VIDEO GUIDES</text>
+
+  <!-- Subject cards -->
+  <rect x="68" y="128" width="272" height="186" rx="16" fill="#072432"/>
+  <rect x="90" y="150" width="90" height="26" rx="13" fill="rgba(0,255,142,0.2)"/>
+  <text x="105" y="168" fill="#00FF8E" font-family="Arial, sans-serif" font-size="12" font-weight="700">MATHEMATICS</text>
+  <text x="90" y="210" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">Algebra &amp; Functions</text>
+  <text x="90" y="238" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">14 Video Lessons · PDF Notes</text>
+  <circle cx="298" cy="272" r="22" fill="#00FF8E"/>
+  <path d="M293 263l14 9-14 9v-18z" fill="#072432"/>
+
+  <rect x="360" y="128" width="272" height="186" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="382" y="150" width="120" height="26" rx="13" fill="#E6FFF3"/>
+  <text x="396" y="168" fill="#072432" font-family="Arial, sans-serif" font-size="12" font-weight="700">PHYSICAL SCIENCES</text>
+  <text x="382" y="210" fill="#072432" font-family="Arial, sans-serif" font-size="20" font-weight="700">Mechanics &amp; Waves</text>
+  <text x="382" y="238" fill="#64748B" font-family="Arial, sans-serif" font-size="13">CAPS-Aligned Exam Prep</text>
+  <rect x="382" y="264" width="160" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="382" y="264" width="120" height="10" rx="5" fill="#00FF8E"/>
+
+  <!-- Bottom list -->
+  <rect x="68" y="334" width="564" height="62" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="98" cy="365" r="12" fill="#00FF8E"/>
+  <text x="124" y="370" fill="#072432" font-family="Arial, sans-serif" font-size="15" font-weight="700">Homework Tracker &amp; Digital Parent Signatures</text>
+
+  <rect x="68" y="410" width="564" height="62" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="98" cy="441" r="12" fill="#072432"/>
+  <text x="124" y="446" fill="#072432" font-family="Arial, sans-serif" font-size="15" font-weight="700">English, Accounting &amp; Life Sciences Revision Packs</text>
+
+  <rect x="68" y="486" width="564" height="52" rx="12" fill="#E6FFF3"/>
+  <text x="92" y="518" fill="#072432" font-family="Arial, sans-serif" font-size="14" font-weight="700">Mapped directly to your child’s enrolled grade level</text>
+</svg>

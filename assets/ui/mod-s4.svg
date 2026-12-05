@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="16" fill="#072432"/>
+  <rect x="1" y="1" width="638" height="358" rx="15" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <circle cx="540" cy="70" r="120" fill="#00FF8E" opacity="0.08"/>
+  <rect x="36" y="36" width="160" height="30" rx="15" fill="rgba(0,255,142,0.14)"/>
+  <text x="54" y="56" fill="#00FF8E" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">FOR STUDENTS</text>
+  <text x="36" y="140" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="800">Cross-Device Sync</text>
+  <text x="36" y="190" fill="#94A3B8" font-family="Arial, sans-serif" font-size="20" font-weight="500">Install on iOS, Android, or Windows</text>
+  <rect x="36" y="264" width="568" height="58" rx="12" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="68" cy="293" r="12" fill="#00FF8E"/>
+  <text x="96" y="299" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="16" font-weight="600">educater. · www.educater.co.za</text>
+</svg>

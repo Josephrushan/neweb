@@ -1,0 +1,1 @@
+/* Minimal safe stub for offline mirror */
